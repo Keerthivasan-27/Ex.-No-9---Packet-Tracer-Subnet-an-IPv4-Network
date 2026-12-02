@@ -1,5 +1,7 @@
 # Ex. No: 9 - Packet Tracer: Subnet an IPv4 Network
-# Date: ___________
+# Date: ____1/12/2026_______
+KEERTHIVASAN A
+212223060124
 ________________________________________ <br>
 # Objective
 Design, configure, and verify an IPv4 subnetting scheme in Cisco Packet Tracer.<br>
@@ -20,7 +22,8 @@ ________________________________________
 •	Serial DCE/DTE cable for WAN link<br>
 ________________________________________<br>
 # Network Topology Diagram
-(Insert your Packet Tracer screenshot showing CustomerRouter → LAN-A Switch → PC-A, CustomerRouter → LAN-B Switch → PC-B, and ISP side with Router, Switch, Workstation, Server, and Serial link.)<br>
+<img width="1917" height="1078" alt="Screenshot 2026-12-02 214512" src="https://github.com/user-attachments/assets/e5b6ccef-691f-4d7a-a14c-a12cc472727f" />
+
 ________________________________________<br>
 # Addressing Table
 Device	Interface	IP Address	Subnet Mask	Default Gateway<br>
@@ -94,8 +97,19 @@ ________________________________________<br>
 ________________________________________<br>
 # Output (Attach Screenshots)
 •	show ip interface brief on CustomerRouter<br>
+<img width="1917" height="1078" alt="Screenshot 2026-12-02 214630" src="https://github.com/user-attachments/assets/3891fc56-f07a-48b4-a3d1-9abdda569604" />
+
+
 •	show ip route<br>
+<img width="1917" height="1078" alt="Screenshot 2026-12-02 214643" src="https://github.com/user-attachments/assets/3d87de00-1650-4050-b47f-3fc6168a389e" />
+
 •	Successful pings: PC-A → PC-B, PC-A → ISP Server<br>
+<img width="1917" height="1078" alt="Screenshot 2026-12-02 214702" src="https://github.com/user-attachments/assets/a24dfb7e-06aa-466b-8d0c-2c3a07bf5532" />
+<img width="1917" height="1078" alt="Screenshot 2026-12-02 214713" src="https://github.com/user-attachments/assets/ccb69936-8697-481a-98eb-3fc3649e91fa" />
+
+<img width="1917" height="1078" alt="Screenshot 2026-12-02 214545" src="https://github.com/user-attachments/assets/aba06cdd-8367-4167-b548-1b9c69aa51c8" />
+<img width="1917" height="1078" alt="Screenshot 2026-12-02 214534" src="https://github.com/user-attachments/assets/7fbd54c9-8898-442a-a1f0-15bc12beb787" />
+
 ________________________________________<br>
 # Result
 The IPv4 subnetting scheme was successfully designed and implemented. Router, switches, and PCs were configured with correct addressing. Connectivity within LANs, across subnets, and to ISP devices was verified using ping and show commands.<br>
